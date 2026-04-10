@@ -1,0 +1,13 @@
+# Ignore the environment variables
+.env
+
+# Ignore all contents of these data folders
+src/zotero_files/markdowns/*
+src/zotero_files/metadata/*
+src/zotero_files/pdfs/*
+zoterochroma_db
+
+# But don't ignore the .gitkeep file itself (so the folder stays in the repo)
+!src/zotero_files/markdowns/.gitkeep
+!src/zotero_files/metadata/.gitkeep
+!src/zotero_files/pdfs/.gitkeep
